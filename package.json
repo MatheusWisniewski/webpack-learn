@@ -31,5 +31,12 @@
     "webpack-dev-middleware": "^3.3.0",
     "webpack-dev-server": "^3.1.8",
     "webpack-hot-middleware": "^2.24.1"
+  },
+  "overrides": {
+    "fsevents": "^1.2.13",
+    "tar": "^8.0.2",
+    "websocket-driver": "^0.8.2",
+    "node-forge": "^1.4.1",
+    "html-minifier": "^5.0.1"
   }
 }
